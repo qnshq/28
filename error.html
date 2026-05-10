@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Золотарев Александр Евгеньевич">
+    <meta name="keywords" content="ошибка, пароль, доступ">
+    <meta name="description" content="Страница ошибки доступа">
+    <title>Ошибка доступа</title>
+    <link rel="stylesheet" type="text/css" href="styles/style.css">
+</head>
+<body>
+
+<table id="main" align="center">
+    <tr>
+        <td colspan="2" id="header">
+            <h1><a href="index.html">Мой первый простой сайт</a></h1>
+        </td>
+    </tr>
+    
+    <tr>
+        <td id="left">
+            <h2>Навигация</h2>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="secret.html">Секретная страница</a></li>
+                <li><a href="sum.html">Сумматор</a></li>
+                <li><a href="calculator.html">Калькулятор</a></li>
+                <li><a href="newpage.html">Новая страница</a></li>
+            </ul>
+
+            <h2>Ссылки</h2>
+            <ul>
+                <li><a href="https://yandex.ru" target="_blank">Яндекс</a></li>
+                <li><a href="https://google.com" target="_blank">Google</a></li>
+            </ul>
+
+            <h2>Вход</h2>
+            <form action="index.html" method="post">
+                Пользователь:<br>
+                <div align="right"><input name="login" type="text"></div>
+                Пароль:<br>
+                <div align="right"><input name="pwd" type="password"></div>
+                <div align="right"><input name="ok" type="submit" value="Войти"></div>
+            </form>
+        </td>
+        
+        <td id="content">
+            <h2>Ошибка доступа!</h2>
+            <p><strong>Студент:</strong> Золотарев Александр Евгеньевич</p>
+            <p>Вы ввели неверный пароль.</p>
+            <p><a href="secret.html">Попробовать снова</a></p>
+        </td>
+    </tr>
+    
+    <tr>
+        <td colspan="2" id="footer">
+            &copy; Золотарев Александр Евгеньевич
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
